@@ -275,17 +275,6 @@ bags/*
 CLAUDE.md
 
 
-# journal/ — private by default; only the curated public subset is tracked
-journal/*
-!journal/README.md
-!journal/paper/
-!journal/notes/
-
-journal/paper/*
-!journal/paper/main.pdf
-!journal/paper/.latexmkrc
-
-journal/notes/*
-!journal/notes/theory/
-!journal/notes/architectures/
-!journal/notes/modules/
+# Private research material lives in a separate private repo (danielftg/blackbird-journal)
+journal/
+.obsidian/

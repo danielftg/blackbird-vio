@@ -5,21 +5,17 @@ range, low/medium altitude relative to the ground surface, indoor or outdoor, ne
 nothing more than a free flight corridor. It doesn't interact with its environment
 (can't open a door, land somewhere non-trivial, etc.). This repo is the current stage
 of that build; what "current" specifically means keeps changing — the full picture is
-in [journal/paper/main.pdf](journal/paper/main.pdf).
+in the [paper](https://arxiv.org/abs/2608.20891).
 
 ## Map of this repo
 
 ```
 blackbird-vio/
-├── src/       the running code — whatever's currently built
-└── journal/   the research behind it
-    ├── notes/   reasoning, research, evaluation — worked out first
-    └── paper/   the formal write-up of the current state of src/ — written second
+└── src/       the running code — whatever's currently built
 ```
 
-Order of motion: an idea gets worked out in `notes/`, written up formally in `paper/`,
-then `src/` is built or changed to match `paper/`. When something changes about how
-`src/` works, `paper/` changes first.
+The research notes behind the code are kept private; the formal write-up is the
+[paper](https://arxiv.org/abs/2608.20891).
 
 ## Getting started
 
@@ -36,8 +32,7 @@ Then see **[src/README.md](src/README.md)** for what's currently in `src/` and h
 | Question | Where |
 |---|---|
 | What's actually in `src/` right now, and how do I run it? | [src/README.md](src/README.md) |
-| What are we building, and why this way? | [journal/README.md](journal/README.md) |
-| What's the current formal write-up? | [journal/paper/main.pdf](journal/paper/main.pdf) |
+| What's the current formal write-up? | [arXiv:2608.20891](https://arxiv.org/abs/2608.20891) |
 
 ## License
 

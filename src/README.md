@@ -155,7 +155,6 @@ modules/
 ```
 
 For what the algorithm is actually doing — the EKF, the solver, the point
-lifecycle — see [journal/README.md](../journal/README.md) and the
-[paper](../journal/paper/main.pdf).
+lifecycle — see the [paper](https://arxiv.org/abs/2608.20891).
 
 No formal test suite exists in this project (no pytest, no pyproject.toml).
